@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.1"
+  version: "1.1.0"
 
 package:
   name: langchain-unstructured
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/langchain-unstructured/langchain_unstructured-${{ version }}.tar.gz
-  sha256: 9b4b832b8fcdef8598ff634ec6fc0e344e6d8fdae854c5727f717d605d28e406
+  sha256: d9ae6d834179f688003d46a94b8c59489c35cd83ae816d0c5cf2fa0362b6ecdc
 
 build:
   number: 0
